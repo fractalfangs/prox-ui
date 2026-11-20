@@ -67,11 +67,11 @@
     "unsaved_changes_message": "У вас есть несохранённые изменения. Если вы уйдёте, они будут потеряны. Выйти?"
   },
   "title": {
-    "login": "Центр управления CLI Proxy API",
-    "abbr": "CPAMC"
+    "login": "Styx Router",
+    "abbr": "Styx Router"
   },
   "splash": {
-    "title": "CLI Proxy API",
+    "title": "Styx Router",
     "subtitle": "Центр управления"
   },
   "login": {
@@ -2030,7 +2030,7 @@
     "models_catalog_refresh_success": "Каталог моделей обновлён.",
     "models_catalog_refresh_failed": "Не удалось обновить каталог моделей",
     "title": "О системе",
-    "about_title": "CLI Proxy API Management Center",
+    "about_title": "Styx Router",
     "models_search": "Поиск по модели или псевдониму",
     "models_no_matches": "Подходящих моделей нет",
     "other_models": "Другие",

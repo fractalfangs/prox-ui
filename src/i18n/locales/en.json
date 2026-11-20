@@ -67,11 +67,11 @@
     "unsaved_changes_message": "You have unsaved changes. Leaving now will discard them. Do you want to leave?"
   },
   "title": {
-    "login": "CLI Proxy API Management Center",
-    "abbr": "CPAMC"
+    "login": "Styx Router",
+    "abbr": "Styx Router"
   },
   "splash": {
-    "title": "CLI Proxy API",
+    "title": "Styx Router",
     "subtitle": "Management Center"
   },
   "login": {
@@ -2016,7 +2016,7 @@
     "models_catalog_refresh_success": "Model catalog updated.",
     "models_catalog_refresh_failed": "Model catalog update failed",
     "title": "System Information",
-    "about_title": "CLI Proxy API Management Center",
+    "about_title": "Styx Router",
     "models_search": "Search models or aliases",
     "models_no_matches": "No matching models",
     "other_models": "Other",

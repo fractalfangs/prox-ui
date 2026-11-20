@@ -67,11 +67,11 @@
     "unsaved_changes_message": "Kaydedilmemiş Değişiklikler Var. Şimdi Ayrılırsan Bunlar Silinir. Ayrılmak İstiyor Musun?"
   },
   "title": {
-    "login": "CLIProxyAPI Yönetim Merkezi",
-    "abbr": "CPAMC"
+    "login": "Styx Router",
+    "abbr": "Styx Router"
   },
   "splash": {
-    "title": "CLIProxyAPI",
+    "title": "Styx Router",
     "subtitle": "Yönetim Merkezi"
   },
   "login": {
@@ -2016,7 +2016,7 @@
     "models_catalog_refresh_success": "Model kataloğu güncellendi.",
     "models_catalog_refresh_failed": "Model kataloğu güncellenemedi",
     "title": "Sistem Bilgileri",
-    "about_title": "CLIProxyAPI Yönetim Merkezi",
+    "about_title": "Styx Router",
     "models_search": "Model veya takma ad ara",
     "models_no_matches": "Eşleşen model yok",
     "other_models": "Diğer",
