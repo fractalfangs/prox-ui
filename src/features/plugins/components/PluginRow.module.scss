@@ -360,8 +360,8 @@
 }
 
 .pillProminent {
-  background: var(--primary-solid);
-  color: var(--primary-contrast);
+  background: var(--primary-color);
+  color: var(--bg-primary);
 }
 
 .pill .pillSpinner {
@@ -390,7 +390,7 @@
   }
 
   .pillProminent:hover:not(:disabled) {
-    background: var(--primary-solid-hover);
+    background: var(--primary-color);
   }
 }
 

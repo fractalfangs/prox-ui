@@ -462,8 +462,8 @@
 /* 墨色药丸（深色主题自动反相） */
 .primary {
   @extend %pill;
-  background: var(--primary-solid);
-  color: var(--primary-contrast);
+  background: var(--primary-color);
+  color: var(--bg-secondary);
 }
 
 .secondary {
@@ -483,8 +483,8 @@
 
 @media (hover: hover) and (pointer: fine) {
   .primary:hover:not(:disabled) {
-    background: var(--primary-solid-hover);
-    box-shadow: 0 10px 22px -10px color-mix(in srgb, var(--primary-solid) 45%, transparent);
+    background: var(--primary-color);
+    box-shadow: 0 10px 22px -10px color-mix(in srgb, var(--text-primary) 45%, transparent);
   }
 
   .secondary:hover:not(:disabled) {

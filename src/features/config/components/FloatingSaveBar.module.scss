@@ -70,8 +70,8 @@
   gap: 7px;
   border: 0;
   cursor: pointer;
-  background: var(--primary-solid);
-  color: var(--primary-contrast);
+  background: var(--primary-color);
+  color: var(--bg-secondary);
   border-radius: $radius-full;
   padding: 9px 16px;
   font-size: 13px;
@@ -100,8 +100,8 @@
 @media (hover: hover) and (pointer: fine) {
   .savePill:hover:not(:disabled) {
     transform: translateY(-1px);
-    background: var(--primary-solid-hover);
-    box-shadow: 0 12px 26px color-mix(in srgb, var(--primary-solid) 22%, transparent);
+    background: var(--primary-color);
+    box-shadow: 0 12px 26px color-mix(in srgb, var(--text-primary) 22%, transparent);
   }
 }
 
