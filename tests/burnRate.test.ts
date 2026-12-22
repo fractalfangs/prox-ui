@@ -78,6 +78,33 @@ describe('burn rate observations', () => {
     ).toBeNull();
   });
 
+  test('uses the reported Google AI Ultra monthly quota and localized label', () => {
+    const [window] = buildBurnRateWindows(
+      'google-ultra',
+      quota({
+        status: 'success',
+        groups: [
+          {
+            id: 'google-ultra',
+            label: 'Google AI Ultra',
+            buckets: [
+              {
+                id: 'monthly',
+                label: 'google_ultra_quota.monthly',
+                remainingFraction: 0.75,
+                resetAtMs,
+              },
+            ],
+          },
+        ],
+      }),
+      t
+    );
+    expect(window.label).toBe('Google AI Ultra · Shared monthly quota');
+    expect(window.usedPercent).toBe(25);
+    expect(window.resetAtMs).toBe(resetAtMs);
+  });
+
   test('derives Kimi consumption from counts and leaves zero-limit usage unknown', () => {
     const rows = buildBurnRateWindows(
       'kimi',

@@ -91,6 +91,7 @@ export function buildBurnRateWindows(
         resetAtMs: window.resetAt === undefined ? null : window.resetAt * 1000,
       }));
     case 'antigravity':
+    case 'google-ultra':
     case 'plugin':
       return (quota as AntigravityQuotaState).groups.flatMap((group) => {
         const groupKey =
@@ -101,7 +102,11 @@ export function buildBurnRateWindows(
             type === 'antigravity'
               ? resolveAntigravityBucketLabelKey(bucket.label, bucket.window)
               : null;
-          const label = bucketKey ? t(`antigravity_quota.${bucketKey}`) : bucket.label;
+          const label = bucketKey
+            ? t(`antigravity_quota.${bucketKey}`)
+            : type === 'google-ultra'
+              ? t(bucket.label)
+              : bucket.label;
           return {
             id: JSON.stringify([group.id, bucket.id]),
             label: `${groupLabel} · ${label}`,
