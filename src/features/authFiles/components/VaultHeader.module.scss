@@ -80,7 +80,7 @@
   flex-shrink: 0;
 }
 
-/* 墨色药丸主按钮（深色主题下自动反相：text-primary on bg-secondary） */
+/* 普鲁士蓝药丸主按钮：--primary-solid 底 + --primary-contrast 字 */
 .primaryAction {
   display: inline-flex;
   align-items: center;

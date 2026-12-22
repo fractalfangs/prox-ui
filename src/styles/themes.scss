@@ -59,6 +59,9 @@
   --primary-color: #{$accent};
   --primary-hover: #{$accent};
   --primary-active: #{$accent};
+  --primary-solid: var(--primary-color);
+  --primary-solid-hover: var(--primary-hover);
+  --sidebar-bg: var(--bg-primary);
   --primary-contrast: #{$bg};
 
   --success-color: #{$success};
